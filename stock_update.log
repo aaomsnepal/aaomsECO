@@ -3636,3 +3636,21 @@
 2026-12-29 19:22:47,807 - INFO - Stock map saved successfully to stockmap.json
 2026-12-29 19:22:47,807 - INFO - Stock map update completed successfully!
 2026-12-29 19:22:47,807 - INFO - Update completed successfully!
+2026-12-30 04:46:31,010 - INFO - === NEPSE Stock Map Updater ===
+2026-12-30 04:46:31,010 - INFO - API URL: http://localhost:8000
+2026-12-30 04:46:31,011 - INFO - Target file: stockmap.json
+2026-12-30 04:46:31,040 - INFO - Checking API server health...
+2026-12-30 04:46:31,058 - INFO - HTTP Request: GET http://localhost:8000/health "HTTP/1.1 200 OK"
+2026-12-30 04:46:31,059 - INFO - Fetching security list...
+2026-12-30 04:46:34,409 - INFO - HTTP Request: GET http://localhost:8000/SecurityList "HTTP/1.1 200 OK"
+2026-12-30 04:46:34,410 - INFO - Security data fetched: 572 items
+2026-12-30 04:46:34,410 - INFO - Fetching sector data...
+2026-12-30 04:46:37,950 - INFO - HTTP Request: GET http://localhost:8000/SectorScrips "HTTP/1.1 200 OK"
+2026-12-30 04:46:37,951 - INFO - Sector data fetched: 14 sectors
+2026-12-30 04:46:37,951 - INFO - Processing data...
+2026-12-30 04:46:37,951 - INFO - Created symbol-sector map with 572 entries
+2026-12-30 04:46:37,952 - INFO - Created stock map with 546 entries
+2026-12-30 04:46:37,952 - INFO - Saving stock map...
+2026-12-30 04:46:37,954 - INFO - Stock map saved successfully to stockmap.json
+2026-12-30 04:46:37,954 - INFO - Stock map update completed successfully!
+2026-12-30 04:46:37,954 - INFO - Update completed successfully!
